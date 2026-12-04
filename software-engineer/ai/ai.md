@@ -257,6 +257,7 @@
 - [Rork](https://rork.com/)
 - [RPGGO AI](https://www.rpggo.ai/)
 - [Runway](https://runwayml.com/)
+- [Seed Audio 1.5](https://seedaudio15.com/)
 - [Sentra](https://www.sentra.io/)
 - [Serif](https://www.serif.ai/)
 - [ShipKitAI](https://www.shipkit.ai/)
