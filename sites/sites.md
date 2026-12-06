@@ -2,7 +2,7 @@
 
 - Acompanhar proposals do JavaScript ([https://www.proposals.es/](https://www.proposals.es/))
 - Avaliações de Softwares ([https://www.b2bstack.com.br/](https://www.b2bstack.com.br/))
-- Baixar fontes ([https://www.dafont.com/pt/](https://www.dafont.com/pt/), [https://fonts.google.com/](https://fonts.google.com/). [https://fontshare.com/](https://fontshare.com/))
+- Baixar fontes ([https://www.dafont.com/pt/](https://www.dafont.com/pt/), [https://fonts.google.com/](https://fonts.google.com/). [https://fontshare.com/](https://fontshare.com/), [https://dafontstyle.io/](https://dafontstyle.io/))
 - Baixar músicas com free royalty ([https://www.bensound.com/](https://www.bensound.com/), [https://sonniss.com/](https://sonniss.com/))
 - Banco de dados de imagens ([https://depositphotos.com/br/](https://depositphotos.com/br/), [https://www.freepik.com/](https://www.freepik.com/), [https://www.shutterstock.com/](https://www.shutterstock.com/), [https://pixabay.com/pt/](https://pixabay.com/pt/), [https://unsplash.com/pt-br/](https://unsplash.com/pt-br/), [https://www.pexels.com/pt-br/](https://www.pexels.com/pt-br/), [https://www.shopify.com/stock-photos](https://www.shopify.com/stock-photos))
 - Banco de dados de timezones ([https://www.iana.org/time-zones](https://www.iana.org/time-zones))
