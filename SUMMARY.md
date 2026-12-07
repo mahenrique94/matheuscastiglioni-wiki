@@ -45,6 +45,7 @@
   - [IDEs](/software-engineer/ides/ides.md)
   - [Machine Learning](/software-engineer/machine-learning/machine-learning.md)
   - [Metodologias](/software-engineer/methodologies/methodologies.md)
+  - [Navegadores](/software-engineer/browser/browser.md)
   - [Paradigmas](/software-engineer/paradigms/paradigms.md)
   - [Processos](/software-engineer/process/process.md)
   - [Protocolos](/software-engineer/protocols/protocols.md)

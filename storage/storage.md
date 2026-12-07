@@ -49,6 +49,7 @@
 - [KxDB](https://kx.com/)
   - [KDB+](https://kx.com/)
 - [KsqlDB](https://ksqldb.io/)
+- [Kurrent](https://kurrentdb.kurrent.io/)
 - [LanceDB](https://www.lancedb.com/)
 - [LevelDB](https://github.com/google/leveldb)
 - [libSQL](https://github.com/tursodatabase/libsql)

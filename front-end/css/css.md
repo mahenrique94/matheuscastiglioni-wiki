@@ -69,6 +69,7 @@
 - [SupportsCSS](https://supportscss.dev/)
 - [UI5 components](https://sap.github.io/ui5-webcomponents/)
 - [UIKit](https://getuikit.com/)
+- [UISDK](*https://ui-sdk.dev/)
 - [UIVerse](https://uiverse.io/)
 - [UnoCSS](https://github.com/unocss/unocss)
 - [WindiCSS](https://windicss.org/)

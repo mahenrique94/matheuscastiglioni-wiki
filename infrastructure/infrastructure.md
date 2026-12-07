@@ -245,6 +245,7 @@
 
 ## Ferramentas
 - AWS
+  - [Emulator](https://aws.amazon.com/products/developer-tools/emulator/)
   - [Floci](https://floci.io/floci/)
   - [LocalStack](https://www.localstack.cloud/)
 - Microsserviços

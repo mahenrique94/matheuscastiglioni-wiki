@@ -27,6 +27,10 @@
 - [Taffy](https://github.com/DioxusLabs/taffy)
 - [Yew](https://yew.rs/)
 
+### Desktop
+- [GPUI](https://gpui.rs/)
+  - [GPUI Kit](https://gpui-kit.com/)
+
 ### Error Handling
 - [Anyhow](https://docs.rs/anyhow/latest/anyhow/)
 

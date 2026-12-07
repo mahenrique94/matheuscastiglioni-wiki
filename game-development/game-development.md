@@ -283,6 +283,7 @@
 - [Materialize](https://boundingboxsoftware.com/materialize/)
 - [Maya](https://www.autodesk.com.br/products/maya/overview)
   - [mGear Framework](https://www.mgear-framework.com/)
+- [Mesh2motion](https://mesh2motion.org/)
 - [Meshcapade](https://meshcapade.com/)
 - [Meshroom](https://github.com/alicevision/Meshroom)
 - [MetaHuman Creator](https://www.unrealengine.com/en-US/digital-humans)

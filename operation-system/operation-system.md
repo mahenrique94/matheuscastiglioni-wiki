@@ -49,6 +49,7 @@
 - [Ghostty](https://ghostty.org/)
 - [Hyper](https://hyper.is/)
 - [NuShell](https://www.nushell.sh/)
+- [Rex](https://www.superlogical.com/rex)
 - [Warp](https://warp.dev/)
 - [WezTerm](https://wezterm.org/)
 - [WTerm](https://wterm.dev/)

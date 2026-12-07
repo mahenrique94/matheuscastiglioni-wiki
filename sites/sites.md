@@ -11,6 +11,7 @@
 - Calculando especificidade CSS ([https://polypane.app/css-specificity-calculator/](https://polypane.app/css-specificity-calculator/))
 - Calcular dias úteis ([https://www.dias-uteis.com/](https://www.dias-uteis.com/))
 - Capturar e compartilhar screenshot ([https://prnt.sc/](https://prnt.sc/))
+- Coletar informações sobre uma pessoa por @ em redes sociais ([https://github.com/soxoj/maigret](https://github.com/soxoj/maigret))
 - Compartilhar segredos ([https://onetimesecret.com/](https://onetimesecret.com/))
 - Compilador online ([https://godbolt.org/](https://godbolt.org/))
 - Comprar diagramas ([https://text-to-diagram.com/](https://text-to-diagram.com/))
