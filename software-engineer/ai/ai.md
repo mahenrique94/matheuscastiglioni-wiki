@@ -298,6 +298,7 @@
 - [SpeechBrain](https://speechbrain.github.io/)
 - [Speechify](https://speechify.com/)
 - [Spellar AI](https://spellar.ai/)
+- [Spark to Wheels](https://sparktowheels.com/)
 - [Spotter](https://join.spotter.la/)
 - [StageHand](https://www.stagehand.dev/)
 - [Stitch](https://stitch.withgoogle.com)
