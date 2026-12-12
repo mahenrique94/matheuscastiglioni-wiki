@@ -7,6 +7,7 @@
 - Banco de dados de imagens ([https://depositphotos.com/br/](https://depositphotos.com/br/), [https://www.freepik.com/](https://www.freepik.com/), [https://www.shutterstock.com/](https://www.shutterstock.com/), [https://pixabay.com/pt/](https://pixabay.com/pt/), [https://unsplash.com/pt-br/](https://unsplash.com/pt-br/), [https://www.pexels.com/pt-br/](https://www.pexels.com/pt-br/), [https://www.shopify.com/stock-photos](https://www.shopify.com/stock-photos))
 - Banco de dados de timezones ([https://www.iana.org/time-zones](https://www.iana.org/time-zones))
 - Bloco de notas real time online ([http://dontpad.com/](http://dontpad.com/))
+- - Conversar com estranhos anonimamente por texto ([https://twostrangers.org/](https://twostrangers.org/))
 - Calculadora baseado em notas ([https://numbr.dev/](https://numbr.dev/))
 - Calculando especificidade CSS ([https://polypane.app/css-specificity-calculator/](https://polypane.app/css-specificity-calculator/))
 - Calcular dias úteis ([https://www.dias-uteis.com/](https://www.dias-uteis.com/))
