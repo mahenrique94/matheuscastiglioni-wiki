@@ -12,6 +12,7 @@
 - https://prompthero.com/
 - https://prompts.chat/
 - https://reverseengineeranything.org/
+- [Black Falcon AI Model](https://blackfalconaimodel.com/)
 - https://skills.sh/
 - https://theresanaiforthat.com/
 - https://webmcp.link/
