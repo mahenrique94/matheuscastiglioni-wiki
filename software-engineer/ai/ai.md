@@ -341,6 +341,8 @@
 - [Yvo3D](https://yvo3d.com/)
 - [Z.ai](https://chat.z.ai/)
 
+- [Find Deleted Tweets](https://finddeletedtweets.com/)
+
 ## Frameworks
 - [agent-native](https://www.agent-native.com/)
 - [BMad](https://docs.bmad-method.org/)
